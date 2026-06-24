@@ -1,0 +1,8 @@
+ollama
+docker
+fastapi
+uvicorn
+websockets
+python-dotenv
+requests
+beautifulsoup4
